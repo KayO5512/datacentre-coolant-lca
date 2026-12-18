@@ -1,0 +1,21 @@
+parameter,value,unit,source
+heat_load_kW,1000,kW,functional unit
+heat_capture_fraction,1.0,-,functional unit (liquid-loop heat only)
+specific_heat_capacity_kJ_per_kg_K,3.99,kJ/(kg K),ASHRAE 25 % PG at 50 °C via CoolProp (Bell et al. 2014)
+fluid_density_kg_per_m3,1009,kg/m3,ASHRAE via CoolProp
+temperature_rise_K,10,K,assumption
+loop_pressure_drop_kPa,350,kPa,CDU data sheets (nVent CDU800; LiquidStack/Trane CDU-1MW)
+pump_efficiency,0.65,-,assumption (wire-to-water)
+pump_load_fraction,1.0,-,assumption
+drycooler_fan_kW_at_full_heat,20.24,kW,same as immersion team models
+secondary_pump_kW_at_full_heat,3.60,kW,same as immersion team models
+controls_kW,0.5,kW,same as immersion team models
+air_cooling_kW_per_kW_heat,0.085,kW/kW,sensitivity only (lifecycle COP 11.7)
+op_hours,8760,h,full year
+fill_L,100,L,cold-plate loop per MW (assumption)
+density_kgL,1.024,kg/L,PG25 at 20 °C
+life_years,15,yr,assumption; tested at 7.5 and 22.5
+annual_loss_fraction,0.005,1/yr,OCP PG25 guidelines; Vertiv CDU O&M manual
+distance_km,500,km,transport to and from site (assumption)
+recovery_share,0.5,-,share of spent PG25 sent to glycol recovery (Ma et al. 2024)
+renewable_electricity_share,0,-,scenario switch: 0 = DE grid; 1 = 100 % renewable

@@ -1,0 +1,21 @@
+,,PG25,PG25,MO,MO,PAO,PAO
+,,lifetime -50 %,lifetime +50 %,lifetime -50 %,lifetime +50 %,lifetime -50 %,lifetime +50 %
+indicator,unit,,,,,,
+"Climate change, long term",kg CO2 eq (long),0.01,-0.0,2.81,-0.94,2.93,-0.98
+"Climate change, short term",kg CO2 eq (short),0.01,-0.0,2.78,-0.93,2.92,-0.97
+Fossil and nuclear energy use,MJ deprived,0.01,-0.0,4.72,-1.57,1.39,-0.46
+Freshwater acidification,kg SO2 eq,0.01,-0.0,6.14,-2.05,2.76,-0.92
+Freshwater ecotoxicity,CTUe,0.0,-0.0,0.32,-0.11,1.99,-0.66
+Freshwater eutrophication,kg PO4 P-lim eq,0.38,-0.13,25.32,-8.44,60.52,-20.17
+Human toxicity cancer,CTUh,0.0,-0.0,0.71,-0.24,2.51,-0.84
+Human toxicity non cancer,CTUh,0.0,-0.0,0.64,-0.21,1.17,-0.39
+Ionizing radiations,Bq C-14 eq,0.0,-0.0,1.85,-0.62,1.1,-0.37
+"Land occupation, biodiversity",m2 arable land eq .yr,0.01,-0.0,2.11,-0.7,5.09,-1.7
+"Land transformation, biodiversity",m2 arable land eq,0.0,-0.0,4.11,-1.37,17.93,-5.98
+Marine eutrophication,kg N N-lim eq,0.01,-0.0,3.07,-1.02,6.21,-2.07
+Mineral resources use,kg deprived,0.01,-0.0,0.7,-0.23,3.57,-1.19
+Ozone Layer Depletion,kg  CFC-11 eq,0.02,-0.01,13.81,-4.6,3.32,-1.11
+Particulate matter formation,kg PM2.5 eq,0.02,-0.01,7.59,-2.53,5.24,-1.75
+Photochemical oxidant formation,kg NMVOC eq,0.01,-0.0,4.3,-1.43,2.59,-0.86
+Terrestrial acidification,kg SO2 eq,0.01,-0.0,5.86,-1.95,2.7,-0.9
+Water scarcity,m3 world-eq,0.01,-0.0,0.73,-0.24,19.21,-6.4

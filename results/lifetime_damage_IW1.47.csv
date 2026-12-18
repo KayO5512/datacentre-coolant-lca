@@ -1,0 +1,244 @@
+variant,indicator,unit,value
+MO +50%,"Climate change, ecosystem quality, long term",PDF.m2.yr,11.582573448193886
+MO – 50%,"Climate change, ecosystem quality, long term",PDF.m2.yr,12.0265241549164
+MO-Base,"Climate change, ecosystem quality, long term",PDF.m2.yr,11.693561124874517
+PAO + 50%,"Climate change, ecosystem quality, long term",PDF.m2.yr,11.371978199524063
+PAO - Base,"Climate change, ecosystem quality, long term",PDF.m2.yr,11.485513809377265
+PAO −50%,"Climate change, ecosystem quality, long term",PDF.m2.yr,11.826120638936873
+PG25 +50%,"Climate change, ecosystem quality, long term",PDF.m2.yr,13.142756407225095
+PG25 - Base,"Climate change, ecosystem quality, long term",PDF.m2.yr,13.143095888851908
+PG25 -50%,"Climate change, ecosystem quality, long term",PDF.m2.yr,13.144114333732341
+MO +50%,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.4498272184084255
+MO – 50%,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.5787879124488358
+MO-Base,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.482067391918529
+PAO + 50%,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.3877594208544743
+PAO - Base,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.421078276276516
+PAO −50%,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.5210348425426363
+PG25 +50%,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.916494262222927
+PG25 - Base,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.916595968460883
+PG25 -50%,"Climate change, ecosystem quality, short term",PDF.m2.yr,3.9169010871747574
+MO +50%,"Climate change, human health, long term",DALY,5.273733986928169e-05
+MO – 50%,"Climate change, human health, long term",DALY,5.475892254806416e-05
+MO-Base,"Climate change, human health, long term",DALY,5.324273553897734e-05
+PAO + 50%,"Climate change, human health, long term",DALY,5.1778423012073243e-05
+PAO - Base,"Climate change, human health, long term",DALY,5.2295399205601396e-05
+PAO −50%,"Climate change, human health, long term",DALY,5.384632778618586e-05
+PG25 +50%,"Climate change, human health, long term",DALY,5.984098375143611e-05
+PG25 - Base,"Climate change, human health, long term",DALY,5.984252943766354e-05
+PG25 -50%,"Climate change, human health, long term",DALY,5.9847166496345856e-05
+MO +50%,"Climate change, human health, short term",DALY,1.594461334193919e-05
+MO – 50%,"Climate change, human health, short term",DALY,1.6540619166340633e-05
+MO-Base,"Climate change, human health, short term",DALY,1.6093614798039548e-05
+PAO + 50%,"Climate change, human health, short term",DALY,1.5657748811706292e-05
+PAO - Base,"Climate change, human health, short term",DALY,1.5811737836490342e-05
+PAO −50%,"Climate change, human health, short term",DALY,1.6273704910842498e-05
+PG25 +50%,"Climate change, human health, short term",DALY,1.810150280473814e-05
+PG25 - Base,"Climate change, human health, short term",DALY,1.8101972857097586e-05
+PG25 -50%,"Climate change, human health, short term",DALY,1.810338301417594e-05
+MO +50%,Freshwater acidification,PDF.m2.yr,0.06652743833798198
+MO – 50%,Freshwater acidification,PDF.m2.yr,0.07219790242400442
+MO-Base,Freshwater acidification,PDF.m2.yr,0.0679450543594876
+PAO + 50%,Freshwater acidification,PDF.m2.yr,0.06355030815911494
+PAO - Base,Freshwater acidification,PDF.m2.yr,0.064143349963706
+PAO −50%,Freshwater acidification,PDF.m2.yr,0.06592247537747921
+PG25 +50%,Freshwater acidification,PDF.m2.yr,0.07352564055673962
+PG25 - Base,Freshwater acidification,PDF.m2.yr,0.07352791817174638
+PG25 -50%,Freshwater acidification,PDF.m2.yr,0.07353475101676664
+MO +50%,"Freshwater ecotoxicity, long term",PDF.m2.yr,149.28689442639177
+MO – 50%,"Freshwater ecotoxicity, long term",PDF.m2.yr,149.9070498994429
+MO-Base,"Freshwater ecotoxicity, long term",PDF.m2.yr,149.44193329465458
+PAO + 50%,"Freshwater ecotoxicity, long term",PDF.m2.yr,148.24841065743794
+PAO - Base,"Freshwater ecotoxicity, long term",PDF.m2.yr,149.24180761326585
+PAO −50%,"Freshwater ecotoxicity, long term",PDF.m2.yr,152.22199848074965
+PG25 +50%,"Freshwater ecotoxicity, long term",PDF.m2.yr,172.5954841392903
+PG25 - Base,"Freshwater ecotoxicity, long term",PDF.m2.yr,172.5983357254663
+PG25 -50%,"Freshwater ecotoxicity, long term",PDF.m2.yr,172.60689048399436
+MO +50%,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.0566925765911599
+MO – 50%,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.06993259811781619
+MO-Base,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.060002581972824
+PAO + 50%,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.05344171812512671
+PAO - Base,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.05566804652521074
+PAO −50%,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.062347031725462805
+PG25 +50%,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.05735419055383836
+PG25 - Base,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.057359178117100805
+PG25 -50%,"Freshwater ecotoxicity, short term",PDF.m2.yr,0.05737414080688818
+MO +50%,Freshwater eutrophication,PDF.m2.yr,0.0014539889132628885
+MO – 50%,Freshwater eutrophication,PDF.m2.yr,0.001990111698228261
+MO-Base,Freshwater eutrophication,PDF.m2.yr,0.0015880196095042318
+PAO + 50%,Freshwater eutrophication,PDF.m2.yr,0.0025066107371689477
+PAO - Base,Freshwater eutrophication,PDF.m2.yr,0.0031400899273894855
+PAO −50%,Freshwater eutrophication,PDF.m2.yr,0.005040527498051092
+PG25 +50%,Freshwater eutrophication,PDF.m2.yr,0.0013478325421118318
+PG25 - Base,Freshwater eutrophication,PDF.m2.yr,0.0013495245922610808
+PG25 -50%,Freshwater eutrophication,PDF.m2.yr,0.0013546007427088275
+MO +50%,"Human toxicity cancer, long term",DALY,9.649071952086982e-08
+MO – 50%,"Human toxicity cancer, long term",DALY,9.855287937984946e-08
+MO-Base,"Human toxicity cancer, long term",DALY,9.700625948561475e-08
+PAO + 50%,"Human toxicity cancer, long term",DALY,9.445178767635268e-08
+PAO - Base,"Human toxicity cancer, long term",DALY,9.486295530450087e-08
+PAO −50%,"Human toxicity cancer, long term",DALY,9.609645818894547e-08
+PG25 +50%,"Human toxicity cancer, long term",DALY,1.1052663191631321e-07
+PG25 - Base,"Human toxicity cancer, long term",DALY,1.1052909862207331e-07
+PG25 -50%,"Human toxicity cancer, long term",DALY,1.1053649873935376e-07
+MO +50%,"Human toxicity cancer, short term",DALY,2.6353420286619317e-06
+MO – 50%,"Human toxicity cancer, short term",DALY,2.6963172445557237e-06
+MO-Base,"Human toxicity cancer, short term",DALY,2.6505858326353814e-06
+PAO + 50%,"Human toxicity cancer, short term",DALY,2.6710387741181265e-06
+PAO - Base,"Human toxicity cancer, short term",DALY,2.7255470397580492e-06
+PAO −50%,"Human toxicity cancer, short term",DALY,2.88907183667782e-06
+PG25 +50%,"Human toxicity cancer, short term",DALY,3.0010904924488904e-06
+PG25 - Base,"Human toxicity cancer, short term",DALY,3.0011690858420157e-06
+PG25 -50%,"Human toxicity cancer, short term",DALY,3.0014048660213933e-06
+MO +50%,"Human toxicity non-cancer, long term",DALY,2.027263601961709e-06
+MO – 50%,"Human toxicity non-cancer, long term",DALY,2.0639562227603547e-06
+MO-Base,"Human toxicity non-cancer, long term",DALY,2.0364367571613707e-06
+PAO + 50%,"Human toxicity non-cancer, long term",DALY,1.9916384157469325e-06
+PAO - Base,"Human toxicity non-cancer, long term",DALY,2.0020064737120736e-06
+PAO −50%,"Human toxicity non-cancer, long term",DALY,2.033110647607498e-06
+PG25 +50%,"Human toxicity non-cancer, long term",DALY,2.3261155605242115e-06
+PG25 - Base,"Human toxicity non-cancer, long term",DALY,2.326182463374314e-06
+PG25 -50%,"Human toxicity non-cancer, long term",DALY,2.3263831719246215e-06
+MO +50%,"Human toxicity non-cancer, short term",DALY,2.253993900754406e-06
+MO – 50%,"Human toxicity non-cancer, short term",DALY,2.289586542903855e-06
+MO-Base,"Human toxicity non-cancer, short term",DALY,2.262892061291768e-06
+PAO + 50%,"Human toxicity non-cancer, short term",DALY,2.2283079364196247e-06
+PAO - Base,"Human toxicity non-cancer, short term",DALY,2.2450629829637216e-06
+PAO −50%,"Human toxicity non-cancer, short term",DALY,2.295328122596008e-06
+PG25 +50%,"Human toxicity non-cancer, short term",DALY,2.5894781246608807e-06
+PG25 - Base,"Human toxicity non-cancer, short term",DALY,2.589530581623695e-06
+PG25 -50%,"Human toxicity non-cancer, short term",DALY,2.589687952512144e-06
+MO +50%,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.321596501226428e-09
+MO – 50%,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.612201239860806e-09
+MO-Base,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.3942476858850227e-09
+PAO + 50%,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.1456721117672185e-09
+PAO - Base,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.1644562812972442e-09
+PAO −50%,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.2208087898873144e-09
+PG25 +50%,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.662353078651139e-09
+PG25 - Base,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.6624323747770885e-09
+PG25 -50%,"Ionizing radiation, ecosystem quality",PDF.m2.yr,3.662670263154934e-09
+MO +50%,"Ionizing radiation, human health",DALY,6.971765715392284e-08
+MO – 50%,"Ionizing radiation, human health",DALY,7.145038798924857e-08
+MO-Base,"Ionizing radiation, human health",DALY,7.015083986275428e-08
+PAO + 50%,"Ionizing radiation, human health",DALY,6.801242574373537e-08
+PAO - Base,"Ionizing radiation, human health",DALY,6.826199429577726e-08
+PAO −50%,"Ionizing radiation, human health",DALY,6.901069995190284e-08
+PG25 +50%,"Ionizing radiation, human health",DALY,7.968744173905136e-08
+PG25 - Base,"Ionizing radiation, human health",DALY,7.968845972364067e-08
+PG25 -50%,"Ionizing radiation, human health",DALY,7.969151367740849e-08
+MO +50%,"Land occupation, biodiversity",PDF.m2.yr,0.03896512277146509
+MO – 50%,"Land occupation, biodiversity",PDF.m2.yr,0.04006871927390791
+MO-Base,"Land occupation, biodiversity",PDF.m2.yr,0.0392410218970758
+PAO + 50%,"Land occupation, biodiversity",PDF.m2.yr,0.03909578864131677
+PAO - Base,"Land occupation, biodiversity",PDF.m2.yr,0.039770740454826176
+PAO −50%,"Land occupation, biodiversity",PDF.m2.yr,0.04179559589535438
+PG25 +50%,"Land occupation, biodiversity",PDF.m2.yr,0.04444495579104718
+PG25 - Base,"Land occupation, biodiversity",PDF.m2.yr,0.044446898459757536
+PG25 -50%,"Land occupation, biodiversity",PDF.m2.yr,0.04445272646588861
+MO +50%,"Land transformation, biodiversity",PDF.m2.yr,1.2275784796660374
+MO – 50%,"Land transformation, biodiversity",PDF.m2.yr,1.295813681924067
+MO-Base,"Land transformation, biodiversity",PDF.m2.yr,1.2446372802305454
+PAO + 50%,"Land transformation, biodiversity",PDF.m2.yr,1.353124289667535
+PAO - Base,"Land transformation, biodiversity",PDF.m2.yr,1.4391297035686015
+PAO −50%,"Land transformation, biodiversity",PDF.m2.yr,1.6971459452717996
+PG25 +50%,"Land transformation, biodiversity",PDF.m2.yr,1.3793484891345176
+PG25 - Base,"Land transformation, biodiversity",PDF.m2.yr,1.379361152197065
+PG25 -50%,"Land transformation, biodiversity",PDF.m2.yr,1.3793991413847069
+MO +50%,"Marine acidification, long term",PDF.m2.yr,2.7668141712566725
+MO – 50%,"Marine acidification, long term",PDF.m2.yr,2.8739643492724047
+MO-Base,"Marine acidification, long term",PDF.m2.yr,2.793601715760607
+PAO + 50%,"Marine acidification, long term",PDF.m2.yr,2.716166261893623
+PAO - Base,"Marine acidification, long term",PDF.m2.yr,2.7433980279930843
+PAO −50%,"Marine acidification, long term",PDF.m2.yr,2.8250933262914684
+PG25 +50%,"Marine acidification, long term",PDF.m2.yr,3.1388090809016465
+PG25 - Base,"Marine acidification, long term",PDF.m2.yr,3.138890784053357
+PG25 -50%,"Marine acidification, long term",PDF.m2.yr,3.13913589350849
+MO +50%,"Marine acidification, short term",PDF.m2.yr,0.30033794795243185
+MO – 50%,"Marine acidification, short term",PDF.m2.yr,0.31196905051114254
+MO-Base,"Marine acidification, short term",PDF.m2.yr,0.30324572359210966
+PAO + 50%,"Marine acidification, short term",PDF.m2.yr,0.29483982192694974
+PAO - Base,"Marine acidification, short term",PDF.m2.yr,0.2977956863688834
+PAO −50%,"Marine acidification, short term",PDF.m2.yr,0.3066632796946843
+PG25 +50%,"Marine acidification, short term",PDF.m2.yr,0.3407181182297398
+PG25 - Base,"Marine acidification, short term",PDF.m2.yr,0.3407269855307801
+PG25 -50%,"Marine acidification, short term",PDF.m2.yr,0.3407535874339012
+MO +50%,Marine eutrophication,PDF.m2.yr,0.008196130016165218
+MO – 50%,Marine eutrophication,PDF.m2.yr,0.008535249434273752
+MO-Base,Marine eutrophication,PDF.m2.yr,0.008280909870692355
+PAO + 50%,Marine eutrophication,PDF.m2.yr,0.008240655311480875
+PAO - Base,Marine eutrophication,PDF.m2.yr,0.00841482097071113
+PAO −50%,Marine eutrophication,PDF.m2.yr,0.008937317948401892
+PG25 +50%,Marine eutrophication,PDF.m2.yr,0.00926878097640299
+PG25 - Base,Marine eutrophication,PDF.m2.yr,0.009269125022981814
+PG25 -50%,Marine eutrophication,PDF.m2.yr,0.00927015716271828
+MO +50%,Ozone layer depletion,DALY,3.1046845083789838e-09
+MO – 50%,Ozone layer depletion,DALY,3.6823028262084592e-09
+MO-Base,Ozone layer depletion,DALY,3.2490890878363526e-09
+PAO + 50%,Ozone layer depletion,DALY,2.8516704246069677e-09
+PAO - Base,Ozone layer depletion,DALY,2.889947018812736e-09
+PAO −50%,Ozone layer depletion,DALY,3.0047768014300417e-09
+PG25 +50%,Ozone layer depletion,DALY,3.2377298903295528e-09
+PG25 - Base,Ozone layer depletion,DALY,3.2381023256526e-09
+PG25 -50%,Ozone layer depletion,DALY,3.239219631621739e-09
+MO +50%,Particulate matter formation,DALY,2.5706300937010902e-06
+MO – 50%,Particulate matter formation,DALY,2.8375717604458856e-06
+MO-Base,Particulate matter formation,DALY,2.637365510387289e-06
+PAO + 50%,Particulate matter formation,DALY,2.476286793645119e-06
+PAO - Base,Particulate matter formation,DALY,2.520333176362739e-06
+PAO −50%,Particulate matter formation,DALY,2.6524723245156e-06
+PG25 +50%,Particulate matter formation,DALY,2.8099816728861436e-06
+PG25 - Base,Particulate matter formation,DALY,2.810139242564834e-06
+PG25 -50%,Particulate matter formation,DALY,2.810611951600904e-06
+MO +50%,Photochemical oxidant formation,DALY,9.970548877385735e-10
+MO – 50%,Photochemical oxidant formation,DALY,1.0551980529186892e-09
+MO-Base,Photochemical oxidant formation,DALY,1.0115906790336028e-09
+PAO + 50%,Photochemical oxidant formation,DALY,9.657220093992478e-10
+PAO - Base,Photochemical oxidant formation,DALY,9.74145621770229e-10
+PAO −50%,Photochemical oxidant formation,DALY,9.994164588831732e-10
+PG25 +50%,Photochemical oxidant formation,DALY,1.1184567485462996e-09
+PG25 - Base,Photochemical oxidant formation,DALY,1.118499084232362e-09
+PG25 -50%,Photochemical oxidant formation,DALY,1.1186260912905492e-09
+MO +50%,Terrestrial acidification,PDF.m2.yr,0.4463217960407945
+MO – 50%,Terrestrial acidification,PDF.m2.yr,0.48179794536109555
+MO-Base,Terrestrial acidification,PDF.m2.yr,0.4551908333708699
+PAO + 50%,Terrestrial acidification,PDF.m2.yr,0.42750776312380306
+PAO - Base,Terrestrial acidification,PDF.m2.yr,0.4313930739190984
+PAO −50%,Terrestrial acidification,PDF.m2.yr,0.44304900630498467
+PG25 +50%,Terrestrial acidification,PDF.m2.yr,0.49487615237887406
+PG25 - Base,Terrestrial acidification,PDF.m2.yr,0.4948911487830357
+PG25 -50%,Terrestrial acidification,PDF.m2.yr,0.4949361379955206
+MO +50%,Thermally polluted water,PDF.m2.yr,7.264984333746666e-05
+MO – 50%,Thermally polluted water,PDF.m2.yr,7.326790259330629e-05
+MO-Base,Thermally polluted water,PDF.m2.yr,7.280435815142657e-05
+PAO + 50%,Thermally polluted water,PDF.m2.yr,7.139781207999569e-05
+PAO - Base,Thermally polluted water,PDF.m2.yr,7.161107458279108e-05
+PAO −50%,Thermally polluted water,PDF.m2.yr,7.225086209117715e-05
+PG25 +50%,Thermally polluted water,PDF.m2.yr,8.380607228610164e-05
+PG25 - Base,Thermally polluted water,PDF.m2.yr,8.380727454183683e-05
+PG25 -50%,Thermally polluted water,PDF.m2.yr,8.381088130904233e-05
+MO +50%,"Water availability, freshwater ecosystem",PDF.m2.yr,7.034183565796744e-05
+MO – 50%,"Water availability, freshwater ecosystem",PDF.m2.yr,7.101036265662915e-05
+MO-Base,"Water availability, freshwater ecosystem",PDF.m2.yr,7.050896740762454e-05
+PAO + 50%,"Water availability, freshwater ecosystem",PDF.m2.yr,8.046539271713484e-05
+PAO - Base,"Water availability, freshwater ecosystem",PDF.m2.yr,8.595968124290697e-05
+PAO −50%,"Water availability, freshwater ecosystem",PDF.m2.yr,0.00010244254682028131
+PG25 +50%,"Water availability, freshwater ecosystem",PDF.m2.yr,8.108734102590121e-05
+PG25 - Base,"Water availability, freshwater ecosystem",PDF.m2.yr,8.108957322500682e-05
+PG25 -50%,"Water availability, freshwater ecosystem",PDF.m2.yr,8.109626982231458e-05
+MO +50%,"Water availability, human health",DALY,2.2504217157509968e-05
+MO – 50%,"Water availability, human health",DALY,2.268831015736727e-05
+MO-Base,"Water availability, human health",DALY,2.255024040747165e-05
+PAO + 50%,"Water availability, human health",DALY,2.4277627386127945e-05
+PAO - Base,"Water availability, human health",DALY,2.534650914594712e-05
+PAO −50%,"Water availability, human health",DALY,2.855315442542752e-05
+PG25 +50%,"Water availability, human health",DALY,2.5960382139881898e-05
+PG25 - Base,"Water availability, human health",DALY,2.596117315427272e-05
+PG25 -50%,"Water availability, human health",DALY,2.5963546197448278e-05
+MO +50%,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0022898632355226
+MO – 50%,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0023086300151681305
+MO-Base,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0022945549304339828
+PAO + 50%,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0031497492433304407
+PAO - Base,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0035745215090278682
+PAO −50%,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0048488383061201555
+PG25 +50%,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0026415210403644713
+PG25 - Base,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0026415425435658583
+PG25 -50%,"Water availability, terrestrial ecosystem",PDF.m2.yr,0.0026416070531700203

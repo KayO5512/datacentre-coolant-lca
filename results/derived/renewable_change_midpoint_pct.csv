@@ -1,0 +1,19 @@
+indicator,unit,PG25,MO,PAO
+"Climate change, long term",kg CO2 eq (long),-88.3,-85.7,-85.5
+"Climate change, short term",kg CO2 eq (short),-87.2,-84.6,-84.5
+Fossil and nuclear energy use,MJ deprived,-90.4,-85.9,-89.1
+Freshwater acidification,kg SO2 eq,-60.2,-56.3,-58.4
+Freshwater ecotoxicity,CTUe,37.7,37.6,36.9
+Freshwater eutrophication,kg PO4 P-lim eq,-14.6,-10.7,-5.3
+Human toxicity cancer,CTUh,-55.9,-55.4,-54.4
+Human toxicity non cancer,CTUh,-70.6,-70.1,-69.7
+Ionizing radiations,Bq C-14 eq,-93.7,-91.8,-92.6
+"Land occupation, biodiversity",m2 arable land eq .yr,-27.6,-27.0,-26.1
+"Land transformation, biodiversity",m2 arable land eq,90.2,86.3,73.2
+Marine eutrophication,kg N N-lim eq,-20.9,-20.2,-19.5
+Mineral resources use,kg deprived,-64.3,-63.7,-61.7
+Ozone Layer Depletion,kg  CFC-11 eq,-44.7,-38.2,-42.8
+Particulate matter formation,kg PM2.5 eq,-31.5,-29.0,-29.7
+Photochemical oxidant formation,kg NMVOC eq,-56.7,-54.1,-55.1
+Terrestrial acidification,kg SO2 eq,-57.1,-53.6,-55.4
+Water scarcity,m3 world-eq,45.7,45.3,36.4

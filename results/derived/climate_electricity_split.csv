@@ -1,0 +1,4 @@
+technology,electricity_kWh_per_yr,grid_total_kg_per_MWh,renewable_total_kg_per_MWh,non_electricity_kg_per_MWh,non_electricity_share_grid_pct,non_electricity_share_renewable_pct
+PG25,330382.5,21.4976,2.5159,0.0025,0.0114,0.0978
+MO,285032.538,19.1186,2.7424,0.5739,3.002,20.9282
+PAO,279584.7669,18.78,2.7168,0.5898,3.1405,21.709

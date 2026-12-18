@@ -1,0 +1,163 @@
+variant,indicator,unit,value
+MO +50%,"Climate change, long term",kg CO2 eq (long),18.939631817501592
+MO – 50%,"Climate change, long term",kg CO2 eq (long),19.655425810069058
+MO-Base,"Climate change, long term",kg CO2 eq (long),19.11858031564347
+PAO + 50%,"Climate change, long term",kg CO2 eq (long),18.596336949049515
+PAO - Base,"Climate change, long term",kg CO2 eq (long),18.779997250494528
+PAO −50%,"Climate change, long term",kg CO2 eq (long),19.33097815482955
+PG25 +50%,"Climate change, long term",kg CO2 eq (long),21.497085228695575
+PG25 - Base,"Climate change, long term",kg CO2 eq (long),21.4976384551523
+PG25 -50%,"Climate change, long term",kg CO2 eq (long),21.49929813452248
+MO +50%,"Climate change, short term",kg CO2 eq (short),19.493450225118874
+MO – 50%,"Climate change, short term",kg CO2 eq (short),20.222092824698155
+MO-Base,"Climate change, short term",kg CO2 eq (short),19.675610875013692
+PAO + 50%,"Climate change, short term",kg CO2 eq (short),19.14274379222667
+PAO - Base,"Climate change, short term",kg CO2 eq (short),19.331005112320767
+PAO −50%,"Climate change, short term",kg CO2 eq (short),19.895789072603034
+PG25 +50%,"Climate change, short term",kg CO2 eq (short),22.130414923243336
+PG25 - Base,"Climate change, short term",kg CO2 eq (short),22.130989612484488
+PG25 -50%,"Climate change, short term",kg CO2 eq (short),22.132713680207956
+MO +50%,Fossil and nuclear energy use,MJ deprived,290.8472080676414
+MO – 50%,Fossil and nuclear energy use,MJ deprived,309.43489917308983
+MO-Base,Fossil and nuclear energy use,MJ deprived,295.49413084400356
+PAO + 50%,Fossil and nuclear energy use,MJ deprived,278.2863923441963
+PAO - Base,Fossil and nuclear energy use,MJ deprived,279.58201702593686
+PAO −50%,Fossil and nuclear energy use,MJ deprived,283.4688910711586
+PG25 +50%,Fossil and nuclear energy use,MJ deprived,325.3541153759526
+PG25 - Base,Fossil and nuclear energy use,MJ deprived,325.3612931521981
+PG25 -50%,Fossil and nuclear energy use,MJ deprived,325.38282648093474
+MO +50%,Freshwater acidification,kg SO2 eq,2.304410602283907e-13
+MO – 50%,Freshwater acidification,kg SO2 eq,2.4969621174012835e-13
+MO-Base,Freshwater acidification,kg SO2 eq,2.3525484810632514e-13
+PAO + 50%,Freshwater acidification,kg SO2 eq,2.2031029552529092e-13
+PAO - Base,Freshwater acidification,kg SO2 eq,2.2235448382021702e-13
+PAO −50%,Freshwater acidification,kg SO2 eq,2.284870487049954e-13
+PG25 +50%,Freshwater acidification,kg SO2 eq,2.5492361373722804e-13
+PG25 - Base,Freshwater acidification,kg SO2 eq,2.5493149417269385e-13
+PG25 -50%,Freshwater acidification,kg SO2 eq,2.5495513547909126e-13
+MO +50%,Freshwater ecotoxicity,CTUe,260679.92091511574
+MO – 50%,Freshwater ecotoxicity,CTUe,261784.66107470568
+MO-Base,Freshwater ecotoxicity,CTUe,260956.10595501334
+PAO + 50%,Freshwater ecotoxicity,CTUe,258847.12464851918
+PAO - Base,Freshwater ecotoxicity,CTUe,260578.074025696
+PAO −50%,Freshwater ecotoxicity,CTUe,265770.92215722677
+PG25 +50%,Freshwater ecotoxicity,CTUe,301367.2226405364
+PG25 - Base,Freshwater ecotoxicity,CTUe,301372.19405390654
+PG25 -50%,Freshwater ecotoxicity,CTUe,301387.1082940172
+MO +50%,Freshwater eutrophication,kg PO4 P-lim eq,4.053584853888366e-05
+MO – 50%,Freshwater eutrophication,kg PO4 P-lim eq,5.548244950164979e-05
+MO-Base,Freshwater eutrophication,kg PO4 P-lim eq,4.42724987795752e-05
+PAO + 50%,Freshwater eutrophication,kg PO4 P-lim eq,6.988195858834766e-05
+PAO - Base,Freshwater eutrophication,kg PO4 P-lim eq,8.754276481393677e-05
+PAO −50%,Freshwater eutrophication,kg PO4 P-lim eq,0.000140525183490704
+PG25 +50%,Freshwater eutrophication,kg PO4 P-lim eq,3.757630834341832e-05
+PG25 - Base,Freshwater eutrophication,kg PO4 P-lim eq,3.762348111634376e-05
+PG25 -50%,Freshwater eutrophication,kg PO4 P-lim eq,3.7764999435120065e-05
+MO +50%,Human toxicity cancer,CTUh,2.565757878490416e-06
+MO – 50%,Human toxicity cancer,CTUh,2.5899696387661713e-06
+MO-Base,Human toxicity cancer,CTUh,2.571810818559355e-06
+PAO + 50%,Human toxicity cancer,CTUh,2.5505066821461986e-06
+PAO - Base,Human toxicity cancer,CTUh,2.571994257128839e-06
+PAO −50%,Human toxicity cancer,CTUh,2.6364569820767608e-06
+PG25 +50%,Human toxicity cancer,CTUh,2.953355921653765e-06
+PG25 - Base,Human toxicity cancer,CTUh,2.9533892893408892e-06
+PG25 -50%,Human toxicity cancer,CTUh,2.953489392402262e-06
+MO +50%,Human toxicity non cancer,CTUh,3.934606031336488e-06
+MO – 50%,Human toxicity non cancer,CTUh,3.968114345746589e-06
+MO-Base,Human toxicity non cancer,CTUh,3.942983109939014e-06
+PAO + 50%,Human toxicity non cancer,CTUh,3.874437827080325e-06
+PAO - Base,Human toxicity non cancer,CTUh,3.889566146973366e-06
+PAO −50%,Human toxicity non cancer,CTUh,3.934951106652496e-06
+PG25 +50%,Human toxicity non cancer,CTUh,4.538686771965384e-06
+PG25 - Base,Human toxicity non cancer,CTUh,4.5387474195204226e-06
+PG25 -50%,Human toxicity non cancer,CTUh,4.538929362185537e-06
+MO +50%,Ionizing radiations,Bq C-14 eq,331.989942320666
+MO – 50%,Ionizing radiations,Bq C-14 eq,340.24104542828394
+MO-Base,Ionizing radiations,Bq C-14 eq,334.0527180975705
+PAO + 50%,Ionizing radiations,Bq C-14 eq,323.8697766796686
+PAO - Base,Ionizing radiations,Bq C-14 eq,325.0582015776419
+PAO −50%,Ionizing radiations,Bq C-14 eq,328.6234762715615
+PG25 +50%,Ionizing radiations,Bq C-14 eq,379.4652786894558
+PG25 - Base,Ionizing radiations,Bq C-14 eq,379.47012624808883
+PG25 -50%,Ionizing radiations,Bq C-14 eq,379.48466892398807
+MO +50%,"Land occupation, biodiversity",m2 arable land eq .yr,0.05561309407234934
+MO – 50%,"Land occupation, biodiversity",m2 arable land eq .yr,0.05718820565288932
+MO-Base,"Land occupation, biodiversity",m2 arable land eq .yr,0.05600687196748435
+PAO + 50%,"Land occupation, biodiversity",m2 arable land eq .yr,0.055799587346355047
+PAO - Base,"Land occupation, biodiversity",m2 arable land eq .yr,0.05676291444590697
+PAO −50%,"Land occupation, biodiversity",m2 arable land eq .yr,0.05965289574456275
+PG25 +50%,"Land occupation, biodiversity",m2 arable land eq .yr,0.0634342029907565
+PG25 - Base,"Land occupation, biodiversity",m2 arable land eq .yr,0.06343697567078592
+PG25 -50%,"Land occupation, biodiversity",m2 arable land eq .yr,0.06344529371087414
+MO +50%,"Land transformation, biodiversity",m2 arable land eq,0.004852088852632072
+MO – 50%,"Land transformation, biodiversity",m2 arable land eq,0.005121793209491813
+MO-Base,"Land transformation, biodiversity",m2 arable land eq,0.004919514941847008
+PAO + 50%,"Land transformation, biodiversity",m2 arable land eq,0.0053483173506062775
+PAO - Base,"Land transformation, biodiversity",m2 arable land eq,0.005688259698043911
+PAO −50%,"Land transformation, biodiversity",m2 arable land eq,0.00670808674035681
+PG25 +50%,"Land transformation, biodiversity",m2 arable land eq,0.005451970312945247
+PG25 - Base,"Land transformation, biodiversity",m2 arable land eq,0.005452020364575884
+PG25 -50%,"Land transformation, biodiversity",m2 arable land eq,0.005452170519467786
+MO +50%,Marine eutrophication,kg N N-lim eq,0.00045898328294747106
+MO – 50%,Marine eutrophication,kg N N-lim eq,0.0004779739704387136
+MO-Base,Marine eutrophication,kg N N-lim eq,0.0004637309548202819
+PAO + 50%,Marine eutrophication,kg N N-lim eq,0.00046147669943808666
+PAO - Base,Marine eutrophication,kg N N-lim eq,0.00047122997636998474
+PAO −50%,Marine eutrophication,kg N N-lim eq,0.0005004898071656787
+PG25 +50%,Marine eutrophication,kg N N-lim eq,0.0005190517369962195
+PG25 - Base,Marine eutrophication,kg N N-lim eq,0.0005190710036046953
+PG25 -50%,Marine eutrophication,kg N N-lim eq,0.0005191288034301232
+MO +50%,Mineral resources use,kg deprived,0.09577849996419771
+MO – 50%,Mineral resources use,kg deprived,0.0966704231946037
+MO-Base,Mineral resources use,kg deprived,0.09600148077179924
+PAO + 50%,Mineral resources use,kg deprived,0.0960716187666352
+PAO - Base,Mineral resources use,kg deprived,0.09722899563407034
+PAO −50%,Mineral resources use,kg deprived,0.10070112623637588
+PG25 +50%,Mineral resources use,kg deprived,0.11037467366818163
+PG25 - Base,Mineral resources use,kg deprived,0.11037922251867105
+PG25 -50%,Mineral resources use,kg deprived,0.1103928690701393
+MO +50%,Ozone Layer Depletion,kg  CFC-11 eq,1.494318260007159e-06
+MO – 50%,Ozone Layer Depletion,kg  CFC-11 eq,1.7826720528830322e-06
+MO-Base,Ozone Layer Depletion,kg  CFC-11 eq,1.5664067082261274e-06
+PAO + 50%,Ozone Layer Depletion,kg  CFC-11 eq,1.3569895477214103e-06
+PAO - Base,Ozone Layer Depletion,kg  CFC-11 eq,1.3721892310579178e-06
+PAO −50%,Ozone Layer Depletion,kg  CFC-11 eq,1.41778828106744e-06
+PG25 +50%,Ozone Layer Depletion,kg  CFC-11 eq,1.5519169101505636e-06
+PG25 - Base,Ozone Layer Depletion,kg  CFC-11 eq,1.5520417860457856e-06
+PG25 -50%,Ozone Layer Depletion,kg  CFC-11 eq,1.5524164137314512e-06
+MO +50%,Particulate matter formation,kg PM2.5 eq,0.0021421917467331244
+MO – 50%,Particulate matter formation,kg PM2.5 eq,0.002364643135909524
+MO-Base,Particulate matter formation,kg PM2.5 eq,0.002197804594027224
+PAO + 50%,Particulate matter formation,kg PM2.5 eq,0.0020635723299416257
+PAO - Base,Particulate matter formation,kg PM2.5 eq,0.00210027764890847
+PAO −50%,Particulate matter formation,kg PM2.5 eq,0.0022103936058090025
+PG25 +50%,Particulate matter formation,kg PM2.5 eq,0.0023416513962281294
+PG25 - Base,Particulate matter formation,kg PM2.5 eq,0.002341782704293844
+PG25 -50%,Particulate matter formation,kg PM2.5 eq,0.002342176628490986
+MO +50%,Photochemical oxidant formation,kg NMVOC eq,0.02585130360662931
+MO – 50%,Photochemical oxidant formation,kg NMVOC eq,0.02735460214185543
+MO-Base,Photochemical oxidant formation,kg NMVOC eq,0.026227128240435847
+PAO + 50%,Photochemical oxidant formation,kg NMVOC eq,0.025040346685875348
+PAO - Base,Photochemical oxidant formation,kg NMVOC eq,0.025258407852919506
+PAO −50%,Photochemical oxidant formation,kg NMVOC eq,0.025912591354052005
+PG25 +50%,Photochemical oxidant formation,kg NMVOC eq,0.029001618294924043
+PG25 - Base,Photochemical oxidant formation,kg NMVOC eq,0.029002714761938966
+PG25 -50%,Photochemical oxidant formation,kg NMVOC eq,0.02900600416298374
+MO +50%,Terrestrial acidification,kg SO2 eq,1.486072394693733e-07
+MO – 50%,Terrestrial acidification,kg SO2 eq,1.6045113031044266e-07
+MO-Base,Terrestrial acidification,kg SO2 eq,1.5156821217964063e-07
+PAO + 50%,Terrestrial acidification,kg SO2 eq,1.4232775153425375e-07
+PAO - Base,Terrestrial acidification,kg SO2 eq,1.4362208273650237e-07
+PAO −50%,Terrestrial acidification,kg SO2 eq,1.4750507634324836e-07
+PG25 +50%,Terrestrial acidification,kg SO2 eq,1.647540142613241e-07
+PG25 - Base,Terrestrial acidification,kg SO2 eq,1.647590069779308e-07
+PG25 -50%,Terrestrial acidification,kg SO2 eq,1.6477398512775072e-07
+MO +50%,Water scarcity,m3 world-eq,9.877941759194025
+MO – 50%,Water scarcity,m3 world-eq,9.974099606300902
+MO-Base,Water scarcity,m3 world-eq,9.901981220970042
+PAO + 50%,Water scarcity,m3 world-eq,11.30206439945547
+PAO - Base,Water scarcity,m3 world-eq,12.075329195146312
+PAO −50%,Water scarcity,m3 world-eq,14.395123582226033
+PG25 +50%,Water scarcity,m3 world-eq,11.38547274128324
+PG25 - Base,Water scarcity,m3 world-eq,11.38578642007003
+PG25 -50%,Water scarcity,m3 world-eq,11.386727456432405
